@@ -1,6 +1,6 @@
 {
   "name": "@wcagc/source-tag",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Deterministic JSX source attributes for wcagc browser checks",
   "type": "module",
   "license": "MIT",
